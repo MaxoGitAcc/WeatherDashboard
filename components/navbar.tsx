@@ -3,7 +3,7 @@ import { ThemeSwitch } from './theme-switch'
 
 const navbar = () => {
   return (
-    <nav>
+    <nav className='flex justify-start'>
       <ThemeSwitch />
     </nav>
   )

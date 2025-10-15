@@ -1,5 +1,5 @@
-import CityWeather from '@/layout/CityWeather'
 import React from 'react'
+import CityWeather from '@/layout/CityWeather'
 
 const Home = () => {
   return (
